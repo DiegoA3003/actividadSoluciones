@@ -1,0 +1,22 @@
+<div class="container" *ngIf="!mostrarResultado">
+  <h1>Formulario del Estudiante</h1>
+
+  <label>Nombre:</label>
+  <input type="text" [(ngModel)]="nombre" placeholder="Ingresa tu nombre">
+
+  <label>Código:</label>
+  <input type="text" [(ngModel)]="codigo" placeholder="Ingresa tu código">
+
+  <label>Curso:</label>
+  <input type="text" [(ngModel)]="curso" placeholder="Ingresa tu curso">
+
+  <button (click)="enviar()">Mostrar datos</button>
+</div>
+
+<div class="container" *ngIf="mostrarResultado">
+  <h1>Hola {{ nombre }}</h1>
+  <p>Tu código de estudiante es: {{ codigo }}</p>
+  <p>Este es el curso: {{ curso }}</p>
+
+  <button (click)="volver()">Regresar</button>
+</div>
